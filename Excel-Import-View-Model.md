@@ -1,0 +1,1 @@
+ public void CreateRestock(object paramater) - Nimmt als Parameter eine Instanz des VMs und speichert eine neue Bestückungsliste in der Datenbank 
